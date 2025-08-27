@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini RPG Interativo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>⚔️ Projeto TesteAleatório ⚔️</h1>
+
+  <div id="jogo">
+    <div class="personagem">
+      <h2 id="heroiNome">Cavaleiro Rosa</h2>
+      <div class="vida"><div id="heroiVida" class="barra"></div></div>
+      <p id="heroiStatus">Vida: 100 | Mana: 50</p>
+    </div>
+
+    <div class="personagem">
+      <h2 id="monstroNome">Goblin Sombrio</h2>
+      <div class="vida"><div id="monstroVida" class="barra"></div></div>
+      <p id="monstroStatus">Vida: 80</p>
+    </div>
+  </div>
+
+  <div id="acoes">
+    <button onclick="atacar()">⚔️ Atacar</button>
+    <button onclick="poderEspecial()">✨ Poder Especial</button>
+    <button onclick="turnoMonstro()">👹 Passar Turno</button>
+  </div>
+
+  <div id="log"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
